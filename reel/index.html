@@ -65,6 +65,13 @@ h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(30px,4vw,
 .film p b{color:var(--ink)}
 .flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
 .sub{font-size:17px;color:var(--soft);margin:-6px 0 20px;max-width:44em}
+.ad{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:28px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:12px}
+.ad video{display:block;width:100%;aspect-ratio:9/16;border-radius:14px;background:#000}
+.ad .in{padding:8px 8px 8px 0}
+.ad h3{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:28px;letter-spacing:.02em;margin:6px 0 4px}
+.ad p{margin:8px 0 0;font-size:15px;color:var(--soft)}
+.ad p b{color:var(--ink)}
+@media(max-width:700px){.ad{grid-template-columns:minmax(0,1fr)}.ad .in{padding:0 8px 8px}}
 @media(max-width:900px){.films{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:460px){.flow{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:900px){.how{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -113,6 +120,10 @@ h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(30px,4vw,
         <article class="film"><video controls playsinline preload="metadata" poster="../film/v/twelve-paces.jpg" src="../film/v/twelve-paces.mp4"></video><div class="in"><h3>TWELVE PACES</h3><span class="tag">Western · 66 s · dialogue</span><p>High noon, two gunslingers twelve paces apart, waiting for the clock tower bell.</p><p><b>Watch for:</b> a silent standoff on master and over-the-shoulder coverage that keeps the 180° line, one clock tower consistent across every angle, lip-synced dialogue, and a score that cuts dead at the gunshot.</p></div></article>
         <article class="film"><video controls playsinline preload="metadata" poster="../film/v/last-light.jpg" src="../film/v/last-light.mp4"></video><div class="in"><h3>LAST LIGHT</h3><span class="tag">Sci-fi · 55 s · dialogue</span><p>The last astronaut aboard Station Nusantara radios Earth, hoping someone is still listening.</p><p><b>Watch for:</b> one consistent character across interiors and exteriors, practical-looking cockpit light and quiet sound design carrying the isolation.</p></div></article>
       </div>
+
+      <h2 style="margin-top:44px">AI drama ads</h2>
+      <p class="sub">Vertical story ads for TikTok and Reels: a short comedy with a product payoff, made for a fictional brand as a spec piece. Turn the sound on.</p>
+      <article class="ad"><video controls playsinline preload="metadata" poster="../film/v/letup-nembak-di-kantin.jpg" src="../film/v/letup-nembak-di-kantin.mp4"></video><div class="in"><h3>LETUP: NEMBAK DI KANTIN</h3><span class="tag">Spec ad · 9:16 · 37 s · Indonesian dialogue</span><p>Raka finally confesses to Nadia in a crowded school canteen, and his voice cracks. His friend hands him a LETUP: <i>"Minum dulu. Baru ngomong."</i> One sip and he levels up.</p><p><b>Watch for:</b> lip-synced dialogue from the generated performances, a 5-second 3D power-up world (Blender) with game-style LEVEL UP beats, can physics kept realistic (one crack, a thin wisp of CO₂, no fake spray), eyelines and seating kept consistent across reverse shots, every shot colour-matched to one reference, and a score written note by note that drops out on the record scratch.</p><p><b>Process:</b> Gemini / Veo and Google Flow for frames and video, Blender for the 3D can and power-up world, super-resolution upscaling of 360p takes, edit, sound design, mix (−14 LUFS) and grade done in code.</p></div></article>
 
       <h2 style="margin-top:44px">2D &amp; 3D AI animation</h2>
       <p class="sub">Character-driven 2D episodes from my YouTube channels (Cerita Sendal, ARCHIVE) and a 3D particle motion graphic rendered in Blender. Turn the sound on.</p>
