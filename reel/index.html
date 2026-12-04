@@ -72,6 +72,14 @@ h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(30px,4vw,
 .ad p{margin:8px 0 0;font-size:15px;color:var(--soft)}
 .ad p b{color:var(--ink)}
 @media(max-width:700px){.ad{grid-template-columns:minmax(0,1fr)}.ad .in{padding:0 8px 8px}}
+.noneed{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.noneed span{background:var(--yel);color:#161618;font-weight:900;font-size:15px;border-radius:99px;padding:5px 14px}
+.proc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:18px}
+.proc figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:8px 8px 14px}
+.proc img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;background:#000}
+.proc figcaption{padding:10px 6px 0;font-size:14px;color:var(--soft)}
+.proc figcaption b{display:block;color:var(--ink);font-size:16px;margin-bottom:2px}
+@media(max-width:900px){.proc{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){.films{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:460px){.flow{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:900px){.how{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -121,9 +129,16 @@ h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(30px,4vw,
         <article class="film"><video controls playsinline preload="metadata" poster="../film/v/last-light.jpg" src="../film/v/last-light.mp4"></video><div class="in"><h3>LAST LIGHT</h3><span class="tag">Sci-fi · 55 s · dialogue</span><p>The last astronaut aboard Station Nusantara radios Earth, hoping someone is still listening.</p><p><b>Watch for:</b> one consistent character across interiors and exteriors, practical-looking cockpit light and quiet sound design carrying the isolation.</p></div></article>
       </div>
 
-      <h2 style="margin-top:44px">AI drama ads</h2>
-      <p class="sub">Vertical story ads for TikTok and Reels: a short comedy with a product payoff, made for a fictional brand as a spec piece. Turn the sound on.</p>
-      <article class="ad"><video controls playsinline preload="metadata" poster="../film/v/letup-nembak-di-kantin.jpg" src="../film/v/letup-nembak-di-kantin.mp4"></video><div class="in"><h3>LETUP: NEMBAK DI KANTIN</h3><span class="tag">Spec ad · 9:16 · 37 s · Indonesian dialogue</span><p>Raka finally confesses to Nadia in a crowded school canteen, and his voice cracks. His friend hands him a LETUP: <i>"Minum dulu. Baru ngomong."</i> One sip and he levels up.</p><p><b>Watch for:</b> lip-synced dialogue from the generated performances, a 5-second 3D power-up world (Blender) with game-style LEVEL UP beats, can physics kept realistic (one crack, a thin wisp of CO₂, no fake spray), eyelines and seating kept consistent across reverse shots, every shot colour-matched to one reference, and a score written note by note that drops out on the record scratch.</p><p><b>Process:</b> Gemini / Veo and Google Flow for frames and video, Blender for the 3D can and power-up world, super-resolution upscaling of 360p takes, edit, sound design, mix (−14 LUFS) and grade done in code.</p></div></article>
+      <h2 style="margin-top:44px" id="story-ads">AI Story Ads</h2>
+      <p class="sub">30-second story ads for TikTok, Reels and Shorts: a relatable moment, a twist, and the product as the answer. Every frame is made with AI, so there is no shoot to book. Turn the sound on.</p>
+      <div class="noneed"><span>No shoot</span><span>No actors</span><span>No location</span><span>No crew</span><span>Ready in about 5 working days</span></div>
+      <article class="ad"><video controls playsinline preload="metadata" poster="../film/v/letup-nembak-di-kantin.jpg" src="../film/v/letup-nembak-di-kantin.mp4"></video><div class="in"><h3>LETUP: NEMBAK DI KANTIN</h3><span class="tag">Spec ad · fictional soda brand · 9:16 · 37 s</span><p>Raka finally confesses to Nadia in a crowded school canteen, and his voice cracks. His friend hands him a LETUP: <i>"Minum dulu. Baru ngomong."</i> One sip and he levels up.</p><p><b>What you get:</b> a hook in the first 2 seconds, characters who stay the same face in every shot, lip-synced Indonesian dialogue, original music and sound design, subtitles, a 9:16 master plus a 15-second cut, and a 16:9 version on request.</p><p><b>Watch for:</b> realistic can physics (one crack, a thin wisp of CO₂), eyelines and seating that stay consistent across reverse shots, every shot colour-matched to one reference, and a 5-second 3D power-up world built in Blender.</p></div></article>
+      <div class="proc">
+        <figure><img loading="lazy" src="../film/p/proc-1-karakter.jpg" alt="Character turnaround sheet of Raka from four angles"><figcaption><b>1. Characters</b>Each character is designed once and locked: face, outfit, height. Every shot is built from this sheet.</figcaption></figure>
+        <figure><img loading="lazy" src="../film/p/proc-2-recce.jpg" alt="Blender blocking of the canteen table with two placeholder characters and the can"><figcaption><b>2. 3D recce</b>The scene is blocked in Blender: camera, lens, who sits where, where the light comes from.</figcaption></figure>
+        <figure><img loading="lazy" src="../film/p/proc-3-generate.jpg" alt="Raw AI-generated shot of Bimo holding the can and talking"><figcaption><b>3. AI shots</b>Each shot is generated to match the recce, with the line spoken on camera, then checked frame by frame.</figcaption></figure>
+        <figure><img loading="lazy" src="../film/p/proc-4-final.jpg" alt="The same shot after edit and colour grade"><figcaption><b>4. Edit, sound, grade</b>Cut to the beat, music and sound effects, colour matched across shots, subtitles, ready to upload.</figcaption></figure>
+      </div>
 
       <h2 style="margin-top:44px">2D &amp; 3D AI animation</h2>
       <p class="sub">Character-driven 2D episodes from my YouTube channels (Cerita Sendal, ARCHIVE) and a 3D particle motion graphic rendered in Blender. Turn the sound on.</p>
