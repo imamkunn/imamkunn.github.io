@@ -269,6 +269,43 @@
     },
     {
       "type": "film",
+      "judul": "3D animated films",
+      "menu": "3D films",
+      "alamat": "3d-films",
+      "keterangan": "I set the story, camera and look, then build every shot as a real 3D scene with Claude Code, in Blender or in a renderer written for the film. No AI-generated video. Turn the sound on.",
+      "isi": [
+        {
+          "judul": "ILION: ACHILLES VS HECTOR",
+          "label": "3D · one take · 12 s",
+          "deskripsi": "The duel from ILION, rebuilt from zero with new characters, armour and light. Hector closes his eyes for one second, then charges.\n\n**Watch for:** one unbroken camera move, keyframed heroes with simulated capes, crests and leather straps, a few frozen frames when sword meets shield, and a slow-motion fall in path-traced sunset light.",
+          "video": "/film/v/ilion-achilles-vs-hector.mp4",
+          "poster": "/film/v/ilion-achilles-vs-hector.jpg"
+        },
+        {
+          "judul": "TARSIUS",
+          "label": "3D character animation · 9 s",
+          "deskripsi": "A small tarsier chases a firefly, runs out of branch and jumps anyway.\n\n**Watch for:** squash and stretch, ears, tail and scarf that trail behind every move, a look straight into the lens, 420,000 strands of fur, and a score timed to each action.",
+          "video": "/film/v/tarsius.mp4",
+          "poster": "/film/v/tarsius.jpg"
+        },
+        {
+          "judul": "INCURSION",
+          "label": "3D sci-fi · one take · 92 s",
+          "deskripsi": "Two Earths drift too close, and each tries to destroy the other first. The camera drops from orbit into one city, rides the blast back up and lands on the other side, where the last weapon is charging.\n\n**Watch for:** zooms from orbit to street level and back inside one continuous move, crowds and traffic in panic, a planet that cracks from the point of impact and falls in on itself, and sound design with no music.",
+          "video": "/film/v/incursion.mp4",
+          "poster": "/film/v/incursion.jpg"
+        },
+        {
+          "judul": "ILION",
+          "label": "3D, painted look · one take · 96 s",
+          "deskripsi": "The Trojan War in a single camera move: the fleet at dawn, the landing, Achilles and Hector, the arrow in the heel, the wooden horse and the burning city.\n\n**Watch for:** armies in the hundreds, sunset turning to night inside the shot, a painted, brush-textured look, and war drums that go silent just before Hector falls.",
+          "video": "/film/v/ilion.mp4",
+          "poster": "/film/v/ilion.jpg"
+        }
+      ]
+    },
+    {
+      "type": "film",
       "judul": "2D and 3D animation",
       "menu": "Animation",
       "alamat": "animation",
@@ -322,6 +359,6 @@
   "penutup": {
     "judul": "Have a video in mind?",
     "teks": "Send me the brief or a reference and I'll reply with questions, timing and price.",
-    "kredit": "Client videos are shown with their brand names; the brands and logos belong to EZZTOK and SourcePools. Photos, maps and data in the explainers are credited on screen.\n\n“You could have done it yourself” is edited from “Ward Cunningham, Inventor of the Wiki” by Vgrigas, Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Changes: cut, reframed to 9:16, captions, typography, motion graphics, music and sound added. This edit is shared under the same license. [Source](https://commons.wikimedia.org/wiki/File:Ward_Cunningham,_Inventor_of_the_Wiki.webm)."
+    "kredit": "Client videos are shown with their brand names; the brands and logos belong to EZZTOK and SourcePools. Photos, maps and data in the explainers are credited on screen.\n\n“You could have done it yourself” is edited from “Ward Cunningham, Inventor of the Wiki” by Vgrigas, Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Changes: cut, reframed to 9:16, captions, typography, motion graphics, music and sound added. This edit is shared under the same license. [Source](https://commons.wikimedia.org/wiki/File:Ward_Cunningham,_Inventor_of_the_Wiki.webm).\n\nThe 3D films use sounds, models and images from open-licensed libraries, listed on the [film credits page](https://imamkunn.github.io/film/credits/). ILION and INCURSION are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
   }
 }
