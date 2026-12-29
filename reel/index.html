@@ -103,7 +103,7 @@ h1{line-height:1.14}h1 mark{padding:0 .1em;background:linear-gradient(transparen
 :root:not([data-theme=light]) h1 mark{color:light-dark(#161618,#161618)}
 .role{font-weight:800;margin:0}
 .ad{align-items:center}
-@media(min-width:1000px){.reel.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;overflow:visible}.reel.five h3{font-size:21px}}
+@media(min-width:1000px){.reel.five~.nav{display:none}.reel.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;overflow:visible}.reel.five h3{font-size:21px}}
 .links{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:99px;border:2px solid var(--ink);color:var(--ink);background:var(--card);font-weight:800;text-decoration:none}
 .btn.main{background:var(--ink);color:var(--bg)}
@@ -126,134 +126,11 @@ section[id],footer[id]{scroll-margin-top:12px}
 .exp dt{font-weight:900;font-size:17px}.exp dt span{display:block;font-weight:400;font-size:14px;color:var(--soft)}
 .exp dd{margin:0;color:var(--soft)}
 @media(max-width:700px){.docs,.ad.sq,.exp div{grid-template-columns:minmax(0,1fr)}}
+.gap{padding-top:0}.join{margin-top:-20px}.phone video,.film video{object-fit:cover}#wait{min-height:60vh}
 </style>
 </head>
 <body>
-<header class="band">
-  <div class="wrap">
-    <div class="top">
-      <div>
-        <p class="role">Content Specialist, Video Editor &amp; AI Creative Production</p>
-        <h1>Putra Imam Arrasyid edits <mark>short-form</mark>, documentaries and AI films</h1>
-        <p class="lede">I'm based in Greater Jakarta. I make daily short videos for two Singapore brands, run my own YouTube documentary channel, and produce story ads and short films with AI.</p>
-        <div class="links"><a class="btn main" href="mailto:imamarasidputra@gmail.com">Email me</a><a class="btn" href="https://wa.me/6285697689280">WhatsApp</a><a class="btn" href="https://www.linkedin.com/in/putraimam">LinkedIn</a><a class="btn" href="../cv/Putra_Imam_CV.pdf">CV (PDF)</a></div>
-      </div>
-      <div class="facts">
-        <div class="fact"><b>Daily</b><span>Short videos for EZZTOK and SourcePools</span></div>
-        <div class="fact"><b>12K views</b><span>Top documentary on my YouTube channel</span></div>
-        <div class="fact"><b>550K+ views</b><span><a href="https://www.tiktok.com/@imamkunn/video/6856589119263411458" style="color:inherit">One of my TikToks, 2020</a></span></div>
-        <div class="fact"><b>GMT+7</b><span>Remote, full-time or per project</span></div>
-      </div>
-    </div>
-    <nav class="toc" aria-label="Sections"><a href="#client">Client work</a><a href="#documentaries">Documentaries</a><a href="#shorts">Explainers</a><a href="#story-ads">Story ads</a><a href="#films">AI films</a><a href="#animation">Animation</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
-  </div>
-</header>
-
-<main>
-  <section class="band" style="padding-top:0" id="client"><div class="wrap">
-    <h2>Client work: EZZTOK and SourcePools</h2>
-    <p class="sub">EZZTOK sells and rents iPhones in Singapore. SourcePools supplies used iPhones to resellers in Indonesia. I have worked on script, edit, captions and motion graphics for both since December 2026.</p>
-    <div class="reel five" tabindex="0" aria-label="Client videos"><article class="item"><div class="phone"><video src="../client/v/ezztok-split-gift.mp4" poster="../client/p/ezztok-split-gift.jpg" controls playsinline preload="none"></video></div><h3>Four siblings, one iPhone</h3><span class="tag">EZZTOK · 18 s</span><p>A $1,400 phone split four ways, told entirely through a family group chat.</p></article><article class="item"><div class="phone"><video src="../client/v/ezztok-fifty-dollars.mp4" poster="../client/p/ezztok-fifty-dollars.jpg" controls playsinline preload="none"></video></div><h3>Fifty dollars apart</h3><span class="tag">EZZTOK · 16 s</span><p>Two iPhones compared on screen size and storage, ending on a question to comment on.</p></article><article class="item"><div class="phone"><video src="../client/v/ezztok-buy-or-rent.mp4" poster="../client/p/ezztok-buy-or-rent.jpg" controls playsinline preload="none"></video></div><h3>Buy or rent-to-own?</h3><span class="tag">EZZTOK · 16 s</span><p>A split screen that shifts toward whichever option is being explained.</p></article><article class="item"><div class="phone"><video src="../client/v/sourcepools-berapa-tangan.mp4" poster="../client/p/sourcepools-berapa-tangan.jpg" controls playsinline preload="none"></video></div><h3>Udah pindah berapa tangan?</h3><span class="tag">SourcePools · 19 s · Indonesian</span><p>Real warehouse footage with a supply chain that builds up line by line.</p></article><article class="item"><div class="phone"><video src="../client/v/sourcepools-50-ribu.mp4" poster="../client/p/sourcepools-50-ribu.jpg" controls playsinline preload="none"></video></div><h3>Beda 50 ribu itu kecil?</h3><span class="tag">SourcePools · 16 s · Indonesian</span><p>One small number multiplied on screen until it becomes Rp15 million.</p></article></div>
-  </div></section>
-
-  <section class="band" style="padding-top:0" id="documentaries"><div class="wrap">
-    <h2>ARCHIVE Indonesia: YouTube documentaries</h2>
-    <p class="sub">My own channel, in Indonesian, with episodes of around 15 to 20 minutes since December. I choose the topics and direct the story, footage, score and thumbnails. Production is AI-assisted, and the narration is an AI clone of my own voice.</p>
-    <div class="docs"><a class="doc" href="https://www.youtube.com/watch?v=QeWrR4U-u4M" target="_blank" rel="noopener"><div class="th"><img loading="lazy" src="https://i.ytimg.com/vi/QeWrR4U-u4M/maxresdefault.jpg" alt="YouTube thumbnail: Apakah AI itu Dajjal?"></div><h3>Apakah AI itu Dajjal?</h3><span class="vw">12K views</span></a><a class="doc" href="https://www.youtube.com/watch?v=C82ZNXBtGvg" target="_blank" rel="noopener"><div class="th"><img loading="lazy" src="https://i.ytimg.com/vi/C82ZNXBtGvg/maxresdefault.jpg" alt="YouTube thumbnail: Kiamat AI Sudah Dekat? AI Kini Kerjakan Tugas 27 Jam Manusia"></div><h3>Kiamat AI Sudah Dekat? AI Kini Kerjakan Tugas 27 Jam Manusia</h3><span class="vw">8.7K views</span></a><a class="doc" href="https://www.youtube.com/watch?v=-hzuaF7ywYI" target="_blank" rel="noopener"><div class="th"><img loading="lazy" src="https://i.ytimg.com/vi/-hzuaF7ywYI/maxresdefault.jpg" alt="YouTube thumbnail: 2030: The Great Reset, Tanda Akhir Zaman?"></div><h3>2030: The Great Reset, Tanda Akhir Zaman?</h3><span class="vw">6.6K views</span></a><a class="doc" href="https://www.youtube.com/watch?v=tnu7Zu4CrXk" target="_blank" rel="noopener"><div class="th"><img loading="lazy" src="https://i.ytimg.com/vi/tnu7Zu4CrXk/maxresdefault.jpg" alt="YouTube thumbnail: Apa yang Akan Terjadi di Secret Wars?"></div><h3>Apa yang Akan Terjadi di Secret Wars?</h3><span class="vw">5K views</span></a></div>
-    <div class="links"><a class="btn" href="https://www.youtube.com/@Archived.indonesia">See the full channel</a></div>
-    <p class="small" style="margin-top:12px">View counts from YouTube, 29 December 2026.</p>
-  </div></section>
-
-  <section class="band" style="padding-top:0" id="shorts"><div class="wrap">
-    <h2>Face-cam explainers</h2>
-    <p class="sub">I write them, I'm on camera, and the edit is built around one question per video.</p>
-    <article class="ad sq"><video controls playsinline preload="none" poster="p/terminator.jpg" src="v/terminator.mp4"></video><div class="in"><h3>Bakal ada dunia Terminator?</h3><span class="tag">Instagram · Indonesian · 87 s</span><p>I ask whether a Terminator future could happen, and a small 3D assistant flies in to answer.</p><p><b>Watch for:</b> a 3D character placed into real phone footage, with matching light, shadow and eyelines, plus a dialogue that cuts between the two of us, stock footage and simple graphics.</p></div></article>
-    <div class="reel" id="reel" tabindex="0" aria-label="Explainer clips"><article class="item"><div class="phone"><video src="v/10-hitler-mati-di-garut.mp4" poster="p/10-hitler-mati-di-garut.jpg" controls playsinline preload="none"></video></div><h3>Hitler mati di Garut?</h3><span class="tag">Indonesian · 54 s</span><p>Opens on a viewer comment, then archive photos, a dossier card and an animated map to Berlin.</p></article><article class="item"><div class="phone"><video src="v/09-siapa-pribumi-asli-indonesia.mp4" poster="p/09-siapa-pribumi-asli-indonesia.jpg" controls playsinline preload="none"></video></div><h3>Siapa pribumi asli Indonesia?</h3><span class="tag">Indonesian · 60 s</span><p>150,000 years in one minute: ice-age sea levels, cave art, migration routes and an 1854 law.</p></article><article class="item"><div class="phone"><video src="v/13-kucing-oren.mp4" poster="p/13-kucing-oren.jpg" controls playsinline preload="none"></video></div><h3>Kenapa kucing oren kebanyakan jantan?</h3><span class="tag">Indonesian · 48 s</span><p>Genetics on a blueprint grid, with DNA strands, a cell diagram and an animated cat counter.</p></article><article class="item"><div class="phone"><video src="v/12-salam-3-jari.mp4" poster="p/12-salam-3-jari.jpg" controls playsinline preload="none"></video></div><h3>Asal salam 3 jari</h3><span class="tag">Indonesian · 56 s</span><p>One gesture across 1908, 2008 and today, joined by hand match cuts.</p></article><article class="item"><div class="phone"><video src="v/07-seberapa-luas-alam-semesta.mp4" poster="p/07-seberapa-luas-alam-semesta.jpg" controls playsinline preload="none"></video></div><h3>Seberapa luas alam semesta?</h3><span class="tag">Indonesian · 48 s</span><p>Scale explained with counters, light-time timelines and Hubble deep-field zooms.</p></article><article class="item"><div class="phone"><video src="v/11-lubang-tembus-bumi-jakarta.mp4" poster="p/11-lubang-tembus-bumi-jakarta.jpg" controls playsinline preload="none"></video></div><h3>Lubang tembus bumi dari Jakarta</h3><span class="tag">Indonesian · 49 s</span><p>A map zoom into an animated Earth cross-section with depth, temperature and speed.</p></article><article class="item"><div class="phone"><video src="v/01-could-have-done-it.mp4" poster="p/01-could-have-done-it.jpg" controls playsinline preload="none"></video></div><h3>You could have done it yourself</h3><span class="tag">English podcast clip · 22 s</span><p>Cold-open hook cut from a long interview, with keyword stickers and email UI animation.</p></article></div>
-    <div class="nav"><button id="prev" aria-label="Previous clip">&#8592;</button><button id="next" aria-label="Next clip">&#8594;</button></div>
-  </div></section>
-
-  <section class="band" style="padding-top:0" id="story-ads"><div class="wrap">
-    <h2>AI story ads</h2>
-    <p class="sub">Story ads of about 30 seconds for TikTok, Reels and Shorts, made with AI from the first frame to the last, so there is no shoot to book. About five working days each.</p>
-    <article class="ad"><video controls playsinline preload="none" poster="../film/v/letup-nembak-di-kantin.jpg" src="../film/v/letup-nembak-di-kantin.mp4"></video><div class="in"><h3>LETUP: NEMBAK DI KANTIN</h3><span class="tag">Spec ad · fictional soda brand · 9:16 · 37 s</span><p>Raka finally confesses to Nadia in a crowded school canteen, and his voice cracks. His friend hands him a LETUP: <i>"Minum dulu. Baru ngomong."</i> One sip and he levels up.</p><p><b>What you get:</b> a hook in the first 2 seconds, characters who stay the same face in every shot, lip-synced Indonesian dialogue, original music and sound design, subtitles, a 9:16 master plus a 15-second cut, and a 16:9 version on request.</p><p><b>Watch for:</b> realistic can physics (one crack, a thin wisp of CO₂), eyelines and seating that stay consistent across reverse shots, every shot colour-matched to one reference, and a 5-second 3D power-up world built in Blender.</p></div></article>
-      <div class="proc">
-        <figure><img loading="lazy" src="../film/p/proc-1-karakter.jpg" alt="Character turnaround sheet of Raka from four angles"><figcaption><b>1. Characters</b>Each character is designed once and locked: face, outfit, height. Every shot is built from this sheet.</figcaption></figure>
-        <figure><img loading="lazy" src="../film/p/proc-2-recce.jpg" alt="Blender blocking of the canteen table with two placeholder characters and the can"><figcaption><b>2. 3D recce</b>The scene is blocked in Blender: camera, lens, who sits where, where the light comes from.</figcaption></figure>
-        <figure><img loading="lazy" src="../film/p/proc-3-generate.jpg" alt="Raw AI-generated shot of Bimo holding the can and talking"><figcaption><b>3. AI shots</b>Each shot is generated to match the recce, with the line spoken on camera, then checked frame by frame.</figcaption></figure>
-        <figure><img loading="lazy" src="../film/p/proc-4-final.jpg" alt="The same shot after edit and colour grade"><figcaption><b>4. Edit, sound, grade</b>Cut to the beat, music and sound effects, colour matched across shots, subtitles, ready to upload.</figcaption></figure>
-      </div>
-
-      
-  </div></section>
-
-  <section class="band" style="padding-top:0" id="films"><div class="wrap">
-    <h2>AI short films</h2>
-    <p class="sub">Written, storyboarded and produced shot by shot with AI, then edited, scored and graded. Turn the sound on.</p>
-    <div class="films">
-        <article class="film"><video controls playsinline preload="none" poster="../film/v/twelve-paces.jpg" src="../film/v/twelve-paces.mp4"></video><div class="in"><h3>TWELVE PACES</h3><span class="tag">Western · 66 s · dialogue</span><p>High noon, two gunslingers twelve paces apart, waiting for the clock tower bell.</p><p><b>Watch for:</b> a silent standoff on master and over-the-shoulder coverage that keeps the 180° line, one clock tower consistent across every angle, lip-synced dialogue, and a score that cuts dead at the gunshot.</p></div></article>
-        <article class="film"><video controls playsinline preload="none" poster="../film/v/last-light.jpg" src="../film/v/last-light.mp4"></video><div class="in"><h3>LAST LIGHT</h3><span class="tag">Sci-fi · 55 s · dialogue</span><p>The last astronaut aboard Station Nusantara radios Earth, hoping someone is still listening.</p><p><b>Watch for:</b> one consistent character across interiors and exteriors, practical-looking cockpit light and quiet sound design carrying the isolation.</p></div></article>
-      </div>
-
-      
-    <h3 style="font-size:22px;font-weight:900;margin:34px 0 4px">From Blender previz to final frame</h3>
-    <p class="sub" style="margin-top:0">I block each shot in Blender first, so camera, positions and light are fixed before anything is generated. Drag to compare two shots from ASH WINGS, a short in production.</p>
-    <div class="pv" id="pv"></div>
-  </div></section>
-
-  <section class="band" style="padding-top:0" id="animation"><div class="wrap">
-    <h2>2D and 3D animation</h2>
-    <p class="sub">Scenes from my animated YouTube videos (Cerita Sendal and early ARCHIVE episodes) and a particle logo rendered in Blender.</p>
-    <div class="films" style="grid-template-columns:minmax(0,1fr)">
-        <article class="film"><video controls playsinline preload="none" poster="../film/v/ai-animation-reel.jpg" src="../film/v/ai-animation-reel.mp4"></video><div class="in"><h3>AI ANIMATION REEL</h3><span class="tag">2D + 3D · 60 s</span><p>27 beat-synced shots of recurring characters, animated maps, data scenes and period settings in 2D, closing on a 3D particle logo reveal built in Blender (3,200 particles, Cycles render).</p></div></article>
-      </div>
-      
-  </div></section>
-
-  <section class="band" style="padding-top:0" id="experience"><div class="wrap">
-    <h2>Experience</h2>
-    <dl class="exp">
-      <div><dt>EZZTOK and SourcePools, Singapore<span>Dec 2026 to present · contract, remote</span></dt><dd>Content creator and video editor. Daily short videos for TikTok and Instagram, from script to final edit.</dd></div>
-      <div><dt>ARCHIVE Indonesia and Cerita Sendal<span>Nov 2026 to present · own YouTube channels</span></dt><dd>Producer and editor. Documentaries of around 15 to 20 minutes and animated &ldquo;what if&rdquo; stories.</dd></div>
-      <div><dt>Freelance video editor<span>2023 to present · remote</span></dt><dd>Short-form edits, AI short films, story ads, and 2D and 3D animation.</dd></div>
-      <div><dt>Youtoys, toy brand<span>2024 to 2025</span></dt><dd>Content creator and video editor. Concepts, filming, editing and captions for TikTok and Reels.</dd></div>
-      <div><dt>MRMS UMN 2024<span>2024 · Universitas Multimedia Nusantara</span></dt><dd>Content supervision leader. Led the Instagram and TikTok team: content plan, review and approval before posting.</dd></div>
-    </dl>
-    <p class="small" style="margin-top:16px">Tools: CapCut, Blender, Google Veo and Flow, Nano Banana, ElevenLabs, Claude Code, FFmpeg. Studying Strategic Communications at UMN, graduating 2027.</p>
-  </div></section>
-</main>
-
-<footer class="band" style="padding-top:0" id="contact">
-  <div class="wrap foot">
-    <div class="cta"><b>Have a video in mind?</b>Send me the brief or a reference and I'll reply with questions, timing and price.
-      <div class="links"><a class="btn" href="mailto:imamarasidputra@gmail.com">imamarasidputra@gmail.com</a><a class="btn" href="https://wa.me/6285697689280">WhatsApp</a></div></div>
-    <div>
-      <p class="small" style="margin-bottom:10px">Client videos are shown with their brand names; the brands and logos belong to EZZTOK and SourcePools. Photos, maps and data in the explainers are credited on screen.</p>
-      <p class="small">&ldquo;You could have done it yourself&rdquo; is edited from &ldquo;Ward Cunningham, Inventor of the Wiki&rdquo; by Vgrigas, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Changes: cut, reframed to 9:16, captions, typography, motion graphics, music and sound added. This edit is shared under the same license. <a href="https://commons.wikimedia.org/wiki/File:Ward_Cunningham,_Inventor_of_the_Wiki.webm">Source</a>.</p>
-    </div>
-  </div>
-</footer>
-
-<script>
-{
-  const vids = [...document.querySelectorAll("video")];
-  vids.forEach(v => v.addEventListener("play", () => vids.forEach(o => { if (o !== v) o.pause(); })));
-  const reel = document.getElementById("reel");
-  const step = d => reel.scrollBy({left: d * (reel.querySelector(".item").getBoundingClientRect().width + 22), behavior: "smooth"});
-  document.getElementById("prev").addEventListener("click", () => step(-1));
-  document.getElementById("next").addEventListener("click", () => step(1));
-  const shots = [
-    {s:"01", t:"Establishing", d:"House positions and lamp glow on the cliff become the burning stilt village in the storm."},
-    {s:"10", t:"The chain", d:"Chain line, eyeline and screen direction carry straight into the final frame."}
-  ];
-  const pv = document.getElementById("pv");
-  shots.forEach(x => {
-    const f = document.createElement("figure"); f.className = "cmp";
-    f.innerHTML = `<div class="box"><img src="r/ash-${x.s}-final.jpg" alt="Final AI frame, ASH WINGS shot ${x.s}" loading="lazy"><img class="pre" src="r/ash-${x.s}-previz.jpg" alt="Blender previz, ASH WINGS shot ${x.s}" loading="lazy"><span class="lb l1">Blender previz</span><span class="lb l2">Final frame</span><input type="range" min="0" max="100" value="50" aria-label="Compare previz and final frame, shot ${x.s}"><span class="bar"></span></div><figcaption><b>Shot ${x.s}, ${x.t.toLowerCase()}.</b> ${x.d}</figcaption>`;
-    const box = f.querySelector(".box"), r = f.querySelector("input");
-    r.addEventListener("input", () => box.style.setProperty("--p", r.value + "%"));
-    pv.appendChild(f);
-  });
-}
-</script>
+<div id="app"><div class="band" id="wait"><div class="wrap"><noscript>Putra Imam Arrasyid. Email <a href="mailto:imamarasidputra@gmail.com">imamarasidputra@gmail.com</a> or see my <a href="../cv/Putra_Imam_CV.pdf">CV</a>.</noscript></div></div></div>
+<script src="render.js"></script>
 </body>
 </html>

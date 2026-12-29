@@ -1,0 +1,327 @@
+{
+  "profil": {
+    "nama_halaman": "Portofolio Putra Imam Arrasyid: Content Specialist, Video Editor & AI Creative Production",
+    "peran": "Content Specialist, Video Editor & AI Creative Production",
+    "judul": "Putra Imam Arrasyid edits *short-form*, documentaries and AI films",
+    "perkenalan": "I'm based in Greater Jakarta. I make daily short videos for two Singapore brands, run my own YouTube documentary channel, and produce story ads and short films with AI."
+  },
+  "kontak": {
+    "email": "imamarasidputra@gmail.com",
+    "whatsapp": "6285697689280",
+    "linkedin": "https://www.linkedin.com/in/putraimam",
+    "cv": "/cv/Putra_Imam_CV.pdf"
+  },
+  "fakta": [
+    {
+      "besar": "Daily",
+      "kecil": "Short videos for EZZTOK and SourcePools",
+      "link": ""
+    },
+    {
+      "besar": "12K views",
+      "kecil": "Top documentary on my YouTube channel",
+      "link": ""
+    },
+    {
+      "besar": "550K+ views",
+      "kecil": "One of my TikToks, 2020",
+      "link": "https://www.tiktok.com/@imamkunn/video/6856589119263411458"
+    },
+    {
+      "besar": "GMT+7",
+      "kecil": "Remote, full-time or per project",
+      "link": ""
+    }
+  ],
+  "bagian": [
+    {
+      "type": "video_hp",
+      "judul": "Client work: EZZTOK and SourcePools",
+      "menu": "Client work",
+      "alamat": "client",
+      "keterangan": "EZZTOK sells and rents iPhones in Singapore. SourcePools supplies used iPhones to resellers in Indonesia. I have worked on script, edit, captions and motion graphics for both since December 2026.",
+      "isi": [
+        {
+          "judul": "Four siblings, one iPhone",
+          "label": "EZZTOK · 18 s",
+          "deskripsi": "A $1,400 phone split four ways, told entirely through a family group chat.",
+          "video": "/client/v/ezztok-split-gift.mp4",
+          "poster": "/client/p/ezztok-split-gift.jpg"
+        },
+        {
+          "judul": "Fifty dollars apart",
+          "label": "EZZTOK · 16 s",
+          "deskripsi": "Two iPhones compared on screen size and storage, ending on a question to comment on.",
+          "video": "/client/v/ezztok-fifty-dollars.mp4",
+          "poster": "/client/p/ezztok-fifty-dollars.jpg"
+        },
+        {
+          "judul": "Buy or rent-to-own?",
+          "label": "EZZTOK · 16 s",
+          "deskripsi": "A split screen that shifts toward whichever option is being explained.",
+          "video": "/client/v/ezztok-buy-or-rent.mp4",
+          "poster": "/client/p/ezztok-buy-or-rent.jpg"
+        },
+        {
+          "judul": "Udah pindah berapa tangan?",
+          "label": "SourcePools · 19 s · Indonesian",
+          "deskripsi": "Real warehouse footage with a supply chain that builds up line by line.",
+          "video": "/client/v/sourcepools-berapa-tangan.mp4",
+          "poster": "/client/p/sourcepools-berapa-tangan.jpg"
+        },
+        {
+          "judul": "Beda 50 ribu itu kecil?",
+          "label": "SourcePools · 16 s · Indonesian",
+          "deskripsi": "One small number multiplied on screen until it becomes Rp15 million.",
+          "video": "/client/v/sourcepools-50-ribu.mp4",
+          "poster": "/client/p/sourcepools-50-ribu.jpg"
+        }
+      ]
+    },
+    {
+      "type": "youtube",
+      "judul": "ARCHIVE Indonesia: YouTube documentaries",
+      "menu": "Documentaries",
+      "alamat": "documentaries",
+      "keterangan": "My own channel, in Indonesian, with episodes of around 15 to 20 minutes since December. I choose the topics and direct the story, footage, score and thumbnails. Production is AI-assisted, and the narration is an AI clone of my own voice.",
+      "isi": [
+        {
+          "judul": "Apakah AI itu Dajjal?",
+          "link": "https://www.youtube.com/watch?v=QeWrR4U-u4M",
+          "views": "12K"
+        },
+        {
+          "judul": "Kiamat AI Sudah Dekat? AI Kini Kerjakan Tugas 27 Jam Manusia",
+          "link": "https://www.youtube.com/watch?v=C82ZNXBtGvg",
+          "views": "8.7K"
+        },
+        {
+          "judul": "2030: The Great Reset, Tanda Akhir Zaman?",
+          "link": "https://www.youtube.com/watch?v=-hzuaF7ywYI",
+          "views": "6.6K"
+        },
+        {
+          "judul": "Apa yang Akan Terjadi di Secret Wars?",
+          "link": "https://www.youtube.com/watch?v=tnu7Zu4CrXk",
+          "views": "5K"
+        }
+      ],
+      "tombol": "See the full channel",
+      "tombol_link": "https://www.youtube.com/@Archived.indonesia",
+      "catatan": "View counts from YouTube, 29 December 2026."
+    },
+    {
+      "type": "unggulan",
+      "judul": "Face-cam explainers",
+      "menu": "Explainers",
+      "alamat": "shorts",
+      "keterangan": "I write them, I'm on camera, and the edit is built around one question per video.",
+      "bentuk": "1:1",
+      "video_utama": {
+        "judul": "Bakal ada dunia Terminator?",
+        "label": "Instagram · Indonesian · 87 s",
+        "deskripsi": "I ask whether a Terminator future could happen, and a small 3D assistant flies in to answer.\n\n**Watch for:** a 3D character placed into real phone footage, with matching light, shadow and eyelines, plus a dialogue that cuts between the two of us, stock footage and simple graphics.",
+        "video": "/reel/v/terminator.mp4",
+        "poster": "/reel/p/terminator.jpg"
+      },
+      "langkah": []
+    },
+    {
+      "type": "video_hp",
+      "judul": "",
+      "menu": "",
+      "alamat": "",
+      "keterangan": "",
+      "isi": [
+        {
+          "judul": "Hitler mati di Garut?",
+          "label": "Indonesian · 54 s",
+          "deskripsi": "Opens on a viewer comment, then archive photos, a dossier card and an animated map to Berlin.",
+          "video": "/reel/v/10-hitler-mati-di-garut.mp4",
+          "poster": "/reel/p/10-hitler-mati-di-garut.jpg"
+        },
+        {
+          "judul": "Siapa pribumi asli Indonesia?",
+          "label": "Indonesian · 60 s",
+          "deskripsi": "150,000 years in one minute: ice-age sea levels, cave art, migration routes and an 1854 law.",
+          "video": "/reel/v/09-siapa-pribumi-asli-indonesia.mp4",
+          "poster": "/reel/p/09-siapa-pribumi-asli-indonesia.jpg"
+        },
+        {
+          "judul": "Kenapa kucing oren kebanyakan jantan?",
+          "label": "Indonesian · 48 s",
+          "deskripsi": "Genetics on a blueprint grid, with DNA strands, a cell diagram and an animated cat counter.",
+          "video": "/reel/v/13-kucing-oren.mp4",
+          "poster": "/reel/p/13-kucing-oren.jpg"
+        },
+        {
+          "judul": "Asal salam 3 jari",
+          "label": "Indonesian · 56 s",
+          "deskripsi": "One gesture across 1908, 2008 and today, joined by hand match cuts.",
+          "video": "/reel/v/12-salam-3-jari.mp4",
+          "poster": "/reel/p/12-salam-3-jari.jpg"
+        },
+        {
+          "judul": "Seberapa luas alam semesta?",
+          "label": "Indonesian · 48 s",
+          "deskripsi": "Scale explained with counters, light-time timelines and Hubble deep-field zooms.",
+          "video": "/reel/v/07-seberapa-luas-alam-semesta.mp4",
+          "poster": "/reel/p/07-seberapa-luas-alam-semesta.jpg"
+        },
+        {
+          "judul": "Lubang tembus bumi dari Jakarta",
+          "label": "Indonesian · 49 s",
+          "deskripsi": "A map zoom into an animated Earth cross-section with depth, temperature and speed.",
+          "video": "/reel/v/11-lubang-tembus-bumi-jakarta.mp4",
+          "poster": "/reel/p/11-lubang-tembus-bumi-jakarta.jpg"
+        },
+        {
+          "judul": "You could have done it yourself",
+          "label": "English podcast clip · 22 s",
+          "deskripsi": "Cold-open hook cut from a long interview, with keyword stickers and email UI animation.",
+          "video": "/reel/v/01-could-have-done-it.mp4",
+          "poster": "/reel/p/01-could-have-done-it.jpg"
+        }
+      ]
+    },
+    {
+      "type": "unggulan",
+      "judul": "AI story ads",
+      "menu": "Story ads",
+      "alamat": "story-ads",
+      "keterangan": "Story ads of about 30 seconds for TikTok, Reels and Shorts, made with AI from the first frame to the last, so there is no shoot to book. About five working days each.",
+      "bentuk": "9:16",
+      "video_utama": {
+        "judul": "LETUP: NEMBAK DI KANTIN",
+        "label": "Spec ad · fictional soda brand · 9:16 · 37 s",
+        "deskripsi": "Raka finally confesses to Nadia in a crowded school canteen, and his voice cracks. His friend hands him a LETUP: \"Minum dulu. Baru ngomong.\" One sip and he levels up.\n\n**What you get:** a hook in the first 2 seconds, characters who stay the same face in every shot, lip-synced Indonesian dialogue, original music and sound design, subtitles, a 9:16 master plus a 15-second cut, and a 16:9 version on request.\n\n**Watch for:** realistic can physics (one crack, a thin wisp of CO₂), eyelines and seating that stay consistent across reverse shots, every shot colour-matched to one reference, and a 5-second 3D power-up world built in Blender.",
+        "video": "/film/v/letup-nembak-di-kantin.mp4",
+        "poster": "/film/v/letup-nembak-di-kantin.jpg"
+      },
+      "langkah": [
+        {
+          "judul": "1. Characters",
+          "teks": "Each character is designed once and locked: face, outfit, height. Every shot is built from this sheet.",
+          "gambar": "/film/p/proc-1-karakter.jpg"
+        },
+        {
+          "judul": "2. 3D recce",
+          "teks": "The scene is blocked in Blender: camera, lens, who sits where, where the light comes from.",
+          "gambar": "/film/p/proc-2-recce.jpg"
+        },
+        {
+          "judul": "3. AI shots",
+          "teks": "Each shot is generated to match the recce, with the line spoken on camera, then checked frame by frame.",
+          "gambar": "/film/p/proc-3-generate.jpg"
+        },
+        {
+          "judul": "4. Edit, sound, grade",
+          "teks": "Cut to the beat, music and sound effects, colour matched across shots, subtitles, ready to upload.",
+          "gambar": "/film/p/proc-4-final.jpg"
+        }
+      ]
+    },
+    {
+      "type": "film",
+      "judul": "AI short films",
+      "menu": "AI films",
+      "alamat": "films",
+      "keterangan": "Written, storyboarded and produced shot by shot with AI, then edited, scored and graded. Turn the sound on.",
+      "isi": [
+        {
+          "judul": "TWELVE PACES",
+          "label": "Western · 66 s · dialogue",
+          "deskripsi": "High noon, two gunslingers twelve paces apart, waiting for the clock tower bell.\n\n**Watch for:** a silent standoff on master and over-the-shoulder coverage that keeps the 180° line, one clock tower consistent across every angle, lip-synced dialogue, and a score that cuts dead at the gunshot.",
+          "video": "/film/v/twelve-paces.mp4",
+          "poster": "/film/v/twelve-paces.jpg"
+        },
+        {
+          "judul": "LAST LIGHT",
+          "label": "Sci-fi · 55 s · dialogue",
+          "deskripsi": "The last astronaut aboard Station Nusantara radios Earth, hoping someone is still listening.\n\n**Watch for:** one consistent character across interiors and exteriors, practical-looking cockpit light and quiet sound design carrying the isolation.",
+          "video": "/film/v/last-light.mp4",
+          "poster": "/film/v/last-light.jpg"
+        }
+      ]
+    },
+    {
+      "type": "banding",
+      "judul": "",
+      "menu": "",
+      "alamat": "",
+      "keterangan": "**From Blender previz to final frame.** I block each shot in Blender first, so camera, positions and light are fixed before anything is generated. Drag to compare two shots from ASH WINGS, a short in production.",
+      "isi": [
+        {
+          "judul": "Shot 01, establishing.",
+          "teks": "House positions and lamp glow on the cliff become the burning stilt village in the storm.",
+          "sebelum": "/reel/r/ash-01-previz.jpg",
+          "sesudah": "/reel/r/ash-01-final.jpg"
+        },
+        {
+          "judul": "Shot 10, the chain.",
+          "teks": "Chain line, eyeline and screen direction carry straight into the final frame.",
+          "sebelum": "/reel/r/ash-10-previz.jpg",
+          "sesudah": "/reel/r/ash-10-final.jpg"
+        }
+      ],
+      "label_sebelum": "Blender previz",
+      "label_sesudah": "Final frame"
+    },
+    {
+      "type": "film",
+      "judul": "2D and 3D animation",
+      "menu": "Animation",
+      "alamat": "animation",
+      "keterangan": "Scenes from my animated YouTube videos (Cerita Sendal and early ARCHIVE episodes) and a particle logo rendered in Blender.",
+      "isi": [
+        {
+          "judul": "AI ANIMATION REEL",
+          "label": "2D + 3D · 60 s",
+          "deskripsi": "27 beat-synced shots of recurring characters, animated maps, data scenes and period settings in 2D, closing on a 3D particle logo reveal built in Blender (3,200 particles, Cycles render).",
+          "video": "/film/v/ai-animation-reel.mp4",
+          "poster": "/film/v/ai-animation-reel.jpg"
+        }
+      ]
+    },
+    {
+      "type": "pengalaman",
+      "judul": "Experience",
+      "menu": "Experience",
+      "alamat": "experience",
+      "keterangan": "",
+      "isi": [
+        {
+          "judul": "EZZTOK and SourcePools, Singapore",
+          "waktu": "Dec 2026 to present · contract, remote",
+          "teks": "Content creator and video editor. Daily short videos for TikTok and Instagram, from script to final edit."
+        },
+        {
+          "judul": "ARCHIVE Indonesia and Cerita Sendal",
+          "waktu": "Nov 2026 to present · own YouTube channels",
+          "teks": "Producer and editor. Documentaries of around 15 to 20 minutes and animated “what if” stories."
+        },
+        {
+          "judul": "Freelance video editor",
+          "waktu": "2023 to present · remote",
+          "teks": "Short-form edits, AI short films, story ads, and 2D and 3D animation."
+        },
+        {
+          "judul": "Youtoys, toy brand",
+          "waktu": "2024 to 2025",
+          "teks": "Content creator and video editor. Concepts, filming, editing and captions for TikTok and Reels."
+        },
+        {
+          "judul": "MRMS UMN 2024",
+          "waktu": "2024 · Universitas Multimedia Nusantara",
+          "teks": "Content supervision leader. Led the Instagram and TikTok team: content plan, review and approval before posting."
+        }
+      ],
+      "catatan": "Tools: CapCut, Blender, Google Veo and Flow, Nano Banana, ElevenLabs, Claude Code, FFmpeg. Studying Strategic Communications at UMN, graduating 2027."
+    }
+  ],
+  "penutup": {
+    "judul": "Have a video in mind?",
+    "teks": "Send me the brief or a reference and I'll reply with questions, timing and price.",
+    "kredit": "Client videos are shown with their brand names; the brands and logos belong to EZZTOK and SourcePools. Photos, maps and data in the explainers are credited on screen.\n\n“You could have done it yourself” is edited from “Ward Cunningham, Inventor of the Wiki” by Vgrigas, Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Changes: cut, reframed to 9:16, captions, typography, motion graphics, music and sound added. This edit is shared under the same license. [Source](https://commons.wikimedia.org/wiki/File:Ward_Cunningham,_Inventor_of_the_Wiki.webm)."
+  }
+}

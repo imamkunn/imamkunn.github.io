@@ -1,0 +1,443 @@
+backend:
+  name: github
+  repo: imamkunn/imamkunn.github.io
+  branch: main
+  commit_messages:
+    create: 'Edit portfolio: {{slug}}'
+    update: 'Edit portfolio: {{slug}}'
+    uploadMedia: Upload {{path}}
+    deleteMedia: Delete {{path}}
+site_url: https://imamkunn.github.io/reel/
+display_url: https://imamkunn.github.io/reel/
+media_folder: media
+public_folder: /media
+media_libraries:
+  default:
+    config:
+      max_file_size: 41943040
+      slugify_filename: true
+output:
+  json:
+    indent_style: space
+    indent_size: 2
+collections:
+- name: porto
+  label: Portofolio
+  editor:
+    preview: false
+  files:
+  - name: halaman
+    label: Halaman portofolio
+    file: data/content.json
+    format: json
+    fields:
+    - label: Bagian atas
+      name: profil
+      widget: object
+      collapsed: true
+      fields:
+      - label: Nama di tab browser
+        name: nama_halaman
+        widget: string
+      - label: Posisi
+        name: peran
+        widget: string
+        required: false
+      - label: Judul besar
+        name: judul
+        widget: string
+        hint: Kata di antara *bintang* diberi stabilo kuning.
+      - label: Perkenalan
+        name: perkenalan
+        widget: text
+        required: false
+    - label: Kontak
+      name: kontak
+      widget: object
+      collapsed: true
+      fields:
+      - label: Email
+        name: email
+        widget: string
+      - label: WhatsApp
+        name: whatsapp
+        widget: string
+        required: false
+        hint: Pakai 62, tanpa + dan spasi.
+      - label: LinkedIn
+        name: linkedin
+        widget: string
+        required: false
+      - label: CV (PDF)
+        name: cv
+        widget: file
+        required: false
+        accept: .pdf
+    - label: Kotak fakta
+      name: fakta
+      widget: list
+      required: false
+      label_singular: Fakta
+      collapsed: true
+      summary: '{{fields.besar}}'
+      fields:
+      - label: Teks besar
+        name: besar
+        widget: string
+      - label: Teks kecil
+        name: kecil
+        widget: string
+      - label: Link
+        name: link
+        widget: string
+        required: false
+    - label: Bagian halaman (geser untuk ganti urutan)
+      name: bagian
+      widget: list
+      label_singular: Bagian
+      collapsed: true
+      types:
+      - label: Video HP (9:16, berjejer)
+        name: video_hp
+        summary: '{{fields.judul}}'
+        fields:
+        - label: Judul bagian
+          name: judul
+          widget: string
+          required: false
+          hint: Kosongkan kalau mau nyambung ke bagian di atasnya.
+        - label: Nama di menu atas
+          name: menu
+          widget: string
+          required: false
+        - label: Alamat
+          name: alamat
+          widget: string
+          required: false
+          hint: 'Untuk link, contoh: films jadi /reel/#films. Huruf kecil, tanpa spasi.'
+        - label: Keterangan
+          name: keterangan
+          widget: text
+          required: false
+        - label: Video
+          name: isi
+          widget: list
+          required: false
+          label_singular: Video
+          collapsed: true
+          summary: '{{fields.judul}}'
+          fields:
+          - label: Judul
+            name: judul
+            widget: string
+          - label: Label kecil
+            name: label
+            widget: string
+            required: false
+            hint: 'Contoh: EZZTOK · 18 s'
+          - label: Deskripsi
+            name: deskripsi
+            widget: text
+            required: false
+            hint: '**tebal** untuk huruf tebal. Baris kosong = paragraf baru.'
+          - label: Video (.mp4, maks. 40 MB)
+            name: video
+            widget: file
+            accept: .mp4,video/mp4
+          - label: Gambar sampul
+            name: poster
+            widget: image
+            required: false
+            hint: Boleh kosong. Kalau kosong, dipakai frame awal video.
+      - label: Kartu YouTube
+        name: youtube
+        summary: '{{fields.judul}}'
+        fields:
+        - label: Judul bagian
+          name: judul
+          widget: string
+          required: false
+          hint: Kosongkan kalau mau nyambung ke bagian di atasnya.
+        - label: Nama di menu atas
+          name: menu
+          widget: string
+          required: false
+        - label: Alamat
+          name: alamat
+          widget: string
+          required: false
+          hint: 'Untuk link, contoh: films jadi /reel/#films. Huruf kecil, tanpa spasi.'
+        - label: Keterangan
+          name: keterangan
+          widget: text
+          required: false
+        - label: Video YouTube
+          name: isi
+          widget: list
+          required: false
+          label_singular: Video
+          collapsed: true
+          summary: '{{fields.judul}}'
+          fields:
+          - label: Judul
+            name: judul
+            widget: string
+          - label: Link YouTube
+            name: link
+            widget: string
+          - label: Views
+            name: views
+            widget: string
+            required: false
+            hint: 'Contoh: 12K'
+        - label: Teks tombol
+          name: tombol
+          widget: string
+          required: false
+        - label: Link tombol
+          name: tombol_link
+          widget: string
+          required: false
+        - label: Catatan kecil
+          name: catatan
+          widget: string
+          required: false
+      - label: Satu video unggulan
+        name: unggulan
+        summary: '{{fields.judul}}'
+        fields:
+        - label: Judul bagian
+          name: judul
+          widget: string
+          required: false
+          hint: Kosongkan kalau mau nyambung ke bagian di atasnya.
+        - label: Nama di menu atas
+          name: menu
+          widget: string
+          required: false
+        - label: Alamat
+          name: alamat
+          widget: string
+          required: false
+          hint: 'Untuk link, contoh: films jadi /reel/#films. Huruf kecil, tanpa spasi.'
+        - label: Keterangan
+          name: keterangan
+          widget: text
+          required: false
+        - label: Bentuk video
+          name: bentuk
+          widget: select
+          options:
+          - '9:16'
+          - '1:1'
+          - '16:9'
+          default: '9:16'
+        - label: Video utama
+          name: video_utama
+          widget: object
+          fields:
+          - label: Judul
+            name: judul
+            widget: string
+          - label: Label kecil
+            name: label
+            widget: string
+            required: false
+            hint: 'Contoh: EZZTOK · 18 s'
+          - label: Deskripsi
+            name: deskripsi
+            widget: text
+            required: false
+            hint: '**tebal** untuk huruf tebal. Baris kosong = paragraf baru.'
+          - label: Video (.mp4, maks. 40 MB)
+            name: video
+            widget: file
+            accept: .mp4,video/mp4
+          - label: Gambar sampul
+            name: poster
+            widget: image
+            required: false
+            hint: Boleh kosong. Kalau kosong, dipakai frame awal video.
+        - label: Langkah / proses (opsional)
+          name: langkah
+          widget: list
+          required: false
+          label_singular: Langkah
+          collapsed: true
+          summary: '{{fields.judul}}'
+          fields:
+          - label: Judul
+            name: judul
+            widget: string
+          - label: Teks
+            name: teks
+            widget: text
+            required: false
+          - label: Gambar
+            name: gambar
+            widget: image
+      - label: Film / video lebar (16:9)
+        name: film
+        summary: '{{fields.judul}}'
+        fields:
+        - label: Judul bagian
+          name: judul
+          widget: string
+          required: false
+          hint: Kosongkan kalau mau nyambung ke bagian di atasnya.
+        - label: Nama di menu atas
+          name: menu
+          widget: string
+          required: false
+        - label: Alamat
+          name: alamat
+          widget: string
+          required: false
+          hint: 'Untuk link, contoh: films jadi /reel/#films. Huruf kecil, tanpa spasi.'
+        - label: Keterangan
+          name: keterangan
+          widget: text
+          required: false
+        - label: Film
+          name: isi
+          widget: list
+          required: false
+          label_singular: Film
+          collapsed: true
+          summary: '{{fields.judul}}'
+          fields:
+          - label: Judul
+            name: judul
+            widget: string
+          - label: Label kecil
+            name: label
+            widget: string
+            required: false
+            hint: 'Contoh: EZZTOK · 18 s'
+          - label: Deskripsi
+            name: deskripsi
+            widget: text
+            required: false
+            hint: '**tebal** untuk huruf tebal. Baris kosong = paragraf baru.'
+          - label: Video (.mp4, maks. 40 MB)
+            name: video
+            widget: file
+            accept: .mp4,video/mp4
+          - label: Gambar sampul
+            name: poster
+            widget: image
+            required: false
+            hint: Boleh kosong. Kalau kosong, dipakai frame awal video.
+      - label: Banding sebelum dan sesudah
+        name: banding
+        summary: Banding {{fields.judul}}
+        fields:
+        - label: Judul bagian
+          name: judul
+          widget: string
+          required: false
+          hint: Kosongkan kalau mau nyambung ke bagian di atasnya.
+        - label: Nama di menu atas
+          name: menu
+          widget: string
+          required: false
+        - label: Alamat
+          name: alamat
+          widget: string
+          required: false
+          hint: 'Untuk link, contoh: films jadi /reel/#films. Huruf kecil, tanpa spasi.'
+        - label: Keterangan
+          name: keterangan
+          widget: text
+          required: false
+        - label: Pasangan gambar
+          name: isi
+          widget: list
+          required: false
+          label_singular: Pasangan
+          collapsed: true
+          summary: '{{fields.judul}}'
+          fields:
+          - label: Judul
+            name: judul
+            widget: string
+          - label: Teks
+            name: teks
+            widget: text
+            required: false
+          - label: Gambar sebelum
+            name: sebelum
+            widget: image
+          - label: Gambar sesudah
+            name: sesudah
+            widget: image
+        - label: Label sebelum
+          name: label_sebelum
+          widget: string
+          required: false
+        - label: Label sesudah
+          name: label_sesudah
+          widget: string
+          required: false
+      - label: Pengalaman kerja
+        name: pengalaman
+        summary: '{{fields.judul}}'
+        fields:
+        - label: Judul bagian
+          name: judul
+          widget: string
+          required: false
+          hint: Kosongkan kalau mau nyambung ke bagian di atasnya.
+        - label: Nama di menu atas
+          name: menu
+          widget: string
+          required: false
+        - label: Alamat
+          name: alamat
+          widget: string
+          required: false
+          hint: 'Untuk link, contoh: films jadi /reel/#films. Huruf kecil, tanpa spasi.'
+        - label: Keterangan
+          name: keterangan
+          widget: text
+          required: false
+        - label: Pengalaman
+          name: isi
+          widget: list
+          required: false
+          label_singular: Pengalaman
+          collapsed: true
+          summary: '{{fields.judul}}'
+          fields:
+          - label: Tempat / posisi
+            name: judul
+            widget: string
+          - label: Waktu
+            name: waktu
+            widget: string
+            required: false
+          - label: Teks
+            name: teks
+            widget: text
+            required: false
+        - label: Catatan kecil
+          name: catatan
+          widget: text
+          required: false
+    - label: Penutup
+      name: penutup
+      widget: object
+      collapsed: true
+      fields:
+      - label: Judul
+        name: judul
+        widget: string
+      - label: Teks
+        name: teks
+        widget: text
+        required: false
+      - label: Kredit
+        name: kredit
+        widget: text
+        required: false
+        hint: 'Link: [teks](https://alamat)'
