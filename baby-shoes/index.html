@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Baby Shoes: AI Animator test, Putra Imam Arrasyid</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Fira+Sans:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#121214);--ink:light-dark(#161618,#f3f1ec);--soft:light-dark(#5f5a50,#b4aea2);--line:light-dark(#d9d1c1,#34343a)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Fira Sans",system-ui,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:40px 20px 64px;display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:48px;align-items:start}
+video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#222;display:block}.v{position:sticky;top:24px}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.08;margin:0}h1{font-size:clamp(38px,6vw,60px)}h2{font-size:25px;margin:34px 0 10px}
+p{margin:8px 0;max-width:62ch}.s{color:var(--soft)}a{color:inherit}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}td:last-child,th:last-child{text-align:right;white-space:nowrap;padding-right:0}tr.t td{font-weight:800;border-bottom:0}
+ul{padding-left:20px;margin:8px 0}li{margin:6px 0}
+@media(max-width:800px){main{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:24px}.v{position:static}}
+</style></head><body><main>
+<div class="v"><video controls playsinline preload="metadata" poster="poster.jpg" src="baby-shoes.mp4"></video><p class="s"><a href="baby-shoes.mp4" download>Download the MP4</a> (1080x1920, 39 s, 56 MB)</p></div>
+<div><h1>Baby Shoes</h1><p>AI Animator test for The Futureverse, by Putra Imam Arrasyid. Made with Track A (Blender with Claude), as offered in your test email. Your script and your voiceover, in the style of the Zelva reference.</p>
+<h2>Hour log</h2>
+<table><tr><th>Part</th><th>What it covers</th><th>Time</th></tr>
+<tr><td>AI generation</td><td>Studying the reference, planning shots, characters, set, animation, first full cut</td><td>2.3 h</td></tr>
+<tr><td>Fix time</td><td>Three revision rounds: anatomy, staging, stiff poses</td><td>3.2 h</td></tr>
+<tr><td>Final export</td><td>Assembly, captions, sound mix, MP4</td><td>0.1 h</td></tr>
+<tr class="t"><td>Total</td><td></td><td>5.6 h</td></tr></table>
+<p class="s">This is clock time from start to finish. About 3.4 of the 5.6 hours was the computer rendering, on two CPU processes.</p>
+<p><b>Next videos will be faster.</b> Much of this time was one-time setup: building the character rigs, the 3D set and the render pipeline from zero. They are reusable now, so I estimate about 2 hours for the next animation of this length.</p>
+<h2>Tools</h2>
+<ul><li>Claude: planning, and all the Python code for characters, set, animation and sound</li><li>Blender 5.3 (Cycles): 3D shop, cameras, light and shadows</li><li>Python with Skia and OpenCV: character drawing, ink lines, two-tone shading, depth blur</li><li>FFmpeg: edit, captions, final mix and export</li><li>Google Flow (Nano Banana, one Veo 3.1 Lite clip): early look test only, not in the final video</li></ul>
+<h2>How the characters stay consistent</h2>
+<ul><li>Each character is one drawing rig with fixed colours, proportions and bone lengths. Every shot uses the same rig, so a face or outfit cannot drift.</li><li>The shop is one 3D set, so the door, counter, clock and shelves stay in place from every angle.</li><li>I sampled 20 Zelva shorts frame by frame and matched the measured colour and contrast.</li><li>A script logged every joint in every frame to find broken arms, wrists and necks.</li></ul>
+<h2>Key direction prompts</h2>
+<ul><li>“The hands still need work, and Zelva’s tone is cooler, soft and smooth.”</li><li>“Find the anatomy and movement errors in every frame and fix them.”</li><li>“She walks through the counter when she goes to the couple.”</li><li>“This pose feels awkward. Find the scenes that look unnatural and make them natural.”</li></ul>
+<p class="s">Translated from Indonesian. Contact: <a href="mailto:imamarasidputra@gmail.com">imamarasidputra@gmail.com</a></p>
+</div></main></body></html>
